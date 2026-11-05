@@ -84,7 +84,6 @@ export default function LeadForm({ id, heading, supporting, location }) {
     }
 
     if (data.success) {
-      const firstName = String(formData.get("name")).trim().split(/\s+/)[0];
       const transactionId = window.crypto?.randomUUID
         ? window.crypto.randomUUID()
         : `${Date.now()}`;
@@ -100,9 +99,7 @@ export default function LeadForm({ id, heading, supporting, location }) {
 
       // Client-side navigation, so the conversion request above is not cancelled.
       // Keep `submitting` true so the button stays disabled until the page changes.
-      router.push(
-        `/restaurant-renovation/thank-you?name=${encodeURIComponent(firstName)}`
-      );
+      router.push("/restaurant-renovation/thank-you");
       return;
     } else {
       setToast({

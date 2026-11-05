@@ -1,4 +1,3 @@
-import { Suspense } from "react";
 import Image from "next/image";
 import ThankYou from "@/components/landing/ThankYou";
 
@@ -18,9 +17,7 @@ export default function ThankYouPage() {
         className="absolute inset-0 w-full h-full object-cover opacity-30"
       />
       <div className="container relative z-10 py-[80px]">
-        <Suspense fallback={null}>
-          <ThankYou />
-        </Suspense>
+        <ThankYou />
       </div>
     </section>
   );
