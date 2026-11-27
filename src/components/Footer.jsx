@@ -114,9 +114,12 @@ export default function Home() {
           </div>
           <div
             className="px-4 py-6 border-t-2 dark:bg-gray-700 flex
-          border-slate-700 justify-between items-center max-md:flex-col"
+          border-slate-700 justify-between items-center gap-3 max-md:flex-col"
           >
             <span className="">Copyright ©{currentYear} by DSCLINX</span>
+            <Link href="/privacy-policy" className="hover:underline">
+              Privacy Policy
+            </Link>
             <div className="">
               <Link target="_blank" href="https://www.moonleyinteractive.com/">
                 {" "}

@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ADDRESS, EMAIL, PHONE } from "./content";
 
-// Contact details and copyright only. No site navigation links.
+// Contact details, copyright and privacy policy only. No site navigation links.
 export default function LandingFooter() {
   const year = new Date().getFullYear();
 
@@ -36,8 +36,16 @@ export default function LandingFooter() {
             <li>{ADDRESS}</li>
           </ul>
         </div>
-        <div className="mt-8 border-t-2 border-slate-700 pt-6 text-sm">
-          Copyright ©{year} by DSCLINX
+        <div className="mt-8 flex justify-between gap-3 border-t-2 border-slate-700 pt-6 text-sm max-md:flex-col">
+          <span>Copyright ©{year} by DSCLINX</span>
+          {/* New tab, so ad visitors keep the landing page and form open. */}
+          <Link
+            href="/privacy-policy"
+            target="_blank"
+            className="hover:underline"
+          >
+            Privacy Policy
+          </Link>
         </div>
       </div>
     </footer>
